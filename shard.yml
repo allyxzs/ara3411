@@ -1,0 +1,10 @@
+name: ara3411
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leafy Greens Watering Calculator — estimates watering for lettuce heads: litres per week, per plant and across the season (ARA 3411, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3411:
+    main: src/main.cr
